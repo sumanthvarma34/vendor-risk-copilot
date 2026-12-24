@@ -1,0 +1,11 @@
+question,type,expected_answer
+How often are high-risk vendors reassessed?,policy,Every 12 months
+How many vendors are high risk?,data,49
+What must happen before a new vendor receives company data?,policy,A risk assessment
+What must vendors handling PII have?,policy,A signed data processing agreement and encryption
+How soon must critical findings be fixed?,policy,Within 30 days
+How quickly must access be revoked when a contract ends?,policy,Within 24 hours
+How many vendors handle PII?,data,45
+How many vendors are in the cloud category?,data,40
+What is the average number of open findings per vendor?,data,4.05
+How many high-risk vendors have more than 5 open findings?,data,35
